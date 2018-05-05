@@ -12,6 +12,7 @@ Clue |
 ```
 
 For example:
+
 Topic | Description
 ----- | -----------
 Environments | DEV, PROD
