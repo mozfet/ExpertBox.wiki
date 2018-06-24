@@ -1,5 +1,7 @@
 Welcome to the ExpertBox wiki!
 
+PLEASE NOTE: THIS REPO IS NO LONGER ACTIVELY USED AND BEING MIGRATED TO GITLAB. THAT WAY ANYONE CAN OPEN TICKETS WITHOUT NEEDING AN ACCOUNT.
+
 Please submit bugs using this table in the description of the issue.
 ```
 Topic | Description
